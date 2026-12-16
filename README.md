@@ -94,7 +94,7 @@ xattr -dr com.apple.quarantine /path/to/Tessel.app
 ## Technical Details
 
 - **Built with**: Electron 44.x
-- **Video Processing**: Bundled FFmpeg 7.1 (hash-pinned GPL static builds) via spawn (`-nostdin`)
+- **Video Processing**: Bundled FFmpeg 9.1 (hash-pinned GPL static builds) via spawn (`-nostdin`)
 - **Architecture**: Context isolation, sandboxed preload (no Node `require` of app modules), asar package with ffmpeg unpacked
 - **Output Format**: MP4, H.264 (`veryfast`), 25 fps, yuv420p
 - **Resolution**: 1280×720 or 1920×1080 (selectable)

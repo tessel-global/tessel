@@ -219,7 +219,7 @@ jobs:
         - Rearrange clips: drag filled cell onto another to swap, or onto empty to copy
         - Cell previews: muted first-frame thumbnail; filenames stay visible
         - Cancel an in-progress convert; grid stays filled after success
-        - Bundled FFmpeg 7.1 on macOS, Linux, and Windows
+        - Bundled FFmpeg 9.1 on macOS, Linux, and Windows
         - MP4, MOV, M4V, WebM, AVI, and MKV inputs
         EOF
 
