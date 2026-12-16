@@ -21,7 +21,7 @@ jobs:
         path: vendor/ffmpeg
         key: ${{ runner.os }}-ffmpeg-${{ hashFiles('scripts/ffmpeg-hashes.json') }}
 
-    # Electron 44 uses @electron/get 5.x; default cache dirs via env-paths('electron'):
+    # Electron uses @electron/get 5.x; default cache dirs via env-paths('electron'):
     # Linux ~/.cache/electron, macOS ~/Library/Caches/electron, Windows %LOCALAPPDATA%/electron/Cache.
     # Override via electron_config_cache so one workspace path works on all OSes in CI.
     - name: Cache Electron download
@@ -110,7 +110,7 @@ jobs:
         path: vendor/ffmpeg
         key: ${{ runner.os }}-ffmpeg-${{ hashFiles('scripts/ffmpeg-hashes.json') }}
 
-    # Electron 44 uses @electron/get 5.x; default cache dirs via env-paths('electron'):
+    # Electron uses @electron/get 5.x; default cache dirs via env-paths('electron'):
     # Linux ~/.cache/electron, macOS ~/Library/Caches/electron, Windows %LOCALAPPDATA%/electron/Cache.
     # Override via electron_config_cache so one workspace path works on all OSes in CI.
     - name: Cache Electron download
