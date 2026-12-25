@@ -231,12 +231,15 @@ function setupIPC() {
     })
 }
 
+// The .ico has a drawing for each small size. Windows would scale one large PNG down.
+const windowIcon = path.join(__dirname, process.platform === 'win32' ? 'assets/icons/win/icon.ico' : 'assets/icons/icon-256.png')
+
 function createMainWindow() {
     mainWindow = new BrowserWindow({
         title: 'Tessel',
         width: isDev ? 800 : 450,
         height: 600,
-        icon: path.join(__dirname, 'assets/icons/icon-256.png'),
+        icon: windowIcon,
         resizable: isDev ? true : false,
         webPreferences: {
             nodeIntegration: false,
@@ -272,7 +275,7 @@ function createAboutWindow() {
         title: 'About Tessel',
         width: 300,
         height: 300,
-        icon: path.join(__dirname, 'assets/icons/icon-256.png'),
+        icon: windowIcon,
         resizable: false,
         webPreferences: {
             nodeIntegration: false,
