@@ -61,7 +61,8 @@ const packagerOptions = {
     icon: path.join(rootDir, target.icon),
     prune: true,
     // CI keeps the Electron download cache in the workspace (electron_config_cache).
-    ignore: [/^\/\.cache($|\/)/],
+    // design/ is mockups, not product code.
+    ignore: [/^\/\.cache($|\/)/, /^\/design($|\/)/],
     out:path.join(rootDir, 'release-builds'),
     afterComplete: [
         async ({ buildPath, platform, arch }) => {

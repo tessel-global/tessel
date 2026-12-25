@@ -21,6 +21,7 @@ Pass this rule to any sub-agents you spawn.
 - **Install**: `npm ci` (or `npm install` after clone).
 - **Test**: `npm test` (`node --test test/*.test.js`).
 - **Dev**: `npm run dev` (nodemon + unpackaged Electron) or `npm start` (unpackaged Electron once).
+- **Designs**: all designs are in `design/` (start with `design/README.md`); `npm run design` opens the lab. The page **1. Current** runs the real code in `app/`. When you change the UI, run `npm run design:check -- app`. When a plan ships, follow "When a plan ships" there.
 - **Packaging**: `npm run package-mac`, `package-win`, or `package-linux` produce distributable binaries in `release-builds/`. These are **not** what `npm start` runs.
 - **GitHub Release**: bump `"version"` in `package.json` and **push** to `master` or `main`. CI publishes a GitHub Release when `gh release view "v$version"` finds no existing release yet (see plans 005, 047); PRs do not release. **workflow_dispatch** on the release workflow only runs the packager matrix and uploads artifacts — it does not run `gh release create`.
 - **Git hooks**: `npm install` runs `prepare`, which sets `git config core.hooksPath scripts/githooks` (local to the repo). You can also run that `git config` command manually. The `commit-msg` hook requires **`python3`** on your PATH. Do **not** disable or bypass the hook (`--no-verify`, removing `core.hooksPath`, etc.).

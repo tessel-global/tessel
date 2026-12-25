@@ -12,6 +12,8 @@ Repo: Tessel (Electron desktop mosaic-video app). There is **no lint/typecheck**
 
 **2026-08-27 fourth audit (`f14caf4`, 1.6.0):** plans **063–085** are the live queue (status **TODO** until an executor lands each one). **Next plan number: 086.**
 
+**Designs:** `2. Next` in the design lab (`npm run design`, see `design/README.md`) draws plans 076–081, 083 and 085. It also has two proposals without a plan: a window that can grow, and the “Conversion complete” message above the buttons.
+
 ## Execution order & status
 
 | Plan | Title | Priority | Effort | Depends on | Status |

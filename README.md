@@ -3,17 +3,17 @@
 A modern desktop application for creating stunning mosaic videos. Combine multiple video files into beautiful 2x2 or 3x3 grid layouts with real-time progress tracking.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-light.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/logo-dark.svg">
-  <img alt="Tessel Logo" src="assets/logo-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="design/shared/logo/logo-light.svg">
+  <source media="(prefers-color-scheme: light)" srcset="design/shared/logo/logo-dark.svg">
+  <img alt="Tessel Logo" src="design/shared/logo/logo-dark.svg">
 </picture>
 
 ## Screenshots
 
 <table>
   <tr>
-    <td><img src="assets/screenshots/2x2.png" alt="2x2 Grid" width="400"></td>
-    <td><img src="assets/screenshots/3x3.png" alt="3x3 Grid" width="400"></td>
+    <td><img src="design/shared/screenshots/2x2.png" alt="2x2 Grid" width="400"></td>
+    <td><img src="design/shared/screenshots/3x3.png" alt="3x3 Grid" width="400"></td>
   </tr>
   <tr>
     <td align="center"><em>2x2 Grid</em></td>
@@ -128,6 +128,10 @@ npm start
 npm test
 ```
 
+### Design lab
+
+`npm run design` starts a local page with every screen of the app, the next version from the open plans, and the brand (logo, website, emails, social). See [design/README.md](design/README.md).
+
 For **production / distributable** binaries, use the packager scripts in [Building Releases](#building-releases) below (`npm run package-mac`, `package-win`, or `package-linux`).
 
 ### Cutting a GitHub Release
@@ -162,7 +166,8 @@ tessel/
 ├── app/                   # Renderer (HTML, CSS, JS; helpers under app/js/)
 ├── lib/                   # Mosaic, session, prefs, etc. (main + tests)
 ├── test/                  # node:test suite
-├── assets/                # Icons, logos, and screenshots
+├── assets/                # App icons
+├── design/                # Design lab: app, brand, logos, screenshots (not in packaged apps)
 ├── scripts/
 │   └── githooks/          # commit-msg hook (strips AI co-author trailers)
 ├── main.js                # Electron main process

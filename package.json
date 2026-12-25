@@ -13,7 +13,13 @@
     "package-mac": "node scripts/package.mjs darwin",
     "package-win": "node scripts/package.mjs win32",
     "package-linux": "node scripts/package.mjs linux",
-    "test": "node --test test/*.test.js"
+    "test": "node --test test/*.test.js",
+    "design": "node design/lab/serve.mjs",
+    "design:check": "electron design/lab/check.mjs",
+    "design:icons": "electron design/lab/icons.mjs",
+    "design:shot": "electron design/lab/shot.mjs",
+    "design:thumbs": "electron design/lab/thumbs.mjs",
+    "design:version": "node design/lab/version.mjs"
   },
   "author": "James Sorbello",
   "license": "MIT",

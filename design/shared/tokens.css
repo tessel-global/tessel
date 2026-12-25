@@ -1,0 +1,16 @@
+/* The look of Tessel as values. Source: app/css/style.css. Change the app first, then this file. */
+:root {
+  --navy: #2d3648;   /* the window */
+  --ink: #1a202c;    /* cells, text on white */
+  --white: #fff;     /* the main action, text on navy */
+  --label: #e8edf4;  /* field labels */
+  --soft: #b7c0cc;   /* secondary text on navy or ink */
+  --line: rgb(255 255 255 / .18);
+  --danger: #ff4444; /* remove, on hover only */
+  --radius: 4px;
+  --shadow: 0 6px 14px rgb(0 0 0 / .32);
+  --gap: 17px;       /* between cells */
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--font); -webkit-font-smoothing: antialiased; }

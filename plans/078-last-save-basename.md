@@ -19,6 +19,7 @@
 - **Depends on**: plans/063-persist-padmode.md (soft)
 - **Category**: direction
 - **Planned at**: commit `f14caf4`, 2026-08-27
+- **Design**: page `mac-save` of design `2-next` (`npm run design`, then `/lab/?d=2-next&p=mac-save`). When this ships, follow "When a plan ships" in `design/README.md`
 
 ## Why this matters
 

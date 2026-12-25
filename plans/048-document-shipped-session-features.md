@@ -39,7 +39,7 @@ Usage (`:66-74`): grid toggle, drop/click, output settings, convert, progress. N
 - MP4, MOV, M4V, WebM, AVI, and MKV inputs
 ```
 
-Live UI: `app/index.html:122-130` Duration select; `app/js/index.js` `restorePrefs` on `DOMContentLoaded`; `swapOrMove` on in-app drag; `app/js/cell-preview.js` muted posters. Screenshots in `assets/screenshots/` already show the Duration row.
+Live UI: `app/index.html:122-130` Duration select; `app/js/index.js` `restorePrefs` on `DOMContentLoaded`; `swapOrMove` on in-app drag; `app/js/cell-preview.js` muted posters. Screenshots in `assets/screenshots/` already show the Duration row. (Since 2026-12-24 they are in `design/shared/screenshots/` and show the empty grids.)
 
 **Conventions**: README is marketing-plain, not an API spec. Release notes heredoc is the user-facing GitHub Release body (plan 005). Short imperative commits. No AI co-author trailers.
 
@@ -59,7 +59,7 @@ Live UI: `app/index.html:122-130` Duration select; `app/js/index.js` `restorePre
 
 **Out of scope**:
 
-- New screenshots (optional; do not block on them)
+- New screenshots (optional; do not block on them). Since 2026-12-24: `npm run design:shot -- --readme` writes them to `design/shared/screenshots/`.
 - Changing restore, duration, swap, or preview code
 - CI pack/publish gates (plan 047)
 - Claiming CSS preview fit equals encode letterbox/crop (043: preview-only)

@@ -19,6 +19,7 @@
 - **Depends on**: plans/065-block-import-during-convert.md
 - **Category**: direction
 - **Planned at**: commit `f14caf4`, 2026-08-27
+- **Design**: page `msg-import-choice` of design `2-next` (`npm run design`, then `/lab/?d=2-next&p=msg-import-choice`). When this ships, follow "When a plan ships" in `design/README.md`
 
 ## Why this matters
 

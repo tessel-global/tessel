@@ -1,0 +1,72 @@
+/* The mail app of the reader: not part of the mail. */
+.mail { background: #e8edf4; color: #1a202c; }
+.client { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 12px 14px; align-items: center; padding: 20px 24px; background: #fff; border-bottom: 1px solid #ccd4de; font-size: 14px; line-height: 1.45; }
+.client p { margin: 0; overflow-wrap: anywhere; }
+.client .client-subject { margin: 0; grid-column: 1 / -1; font-size: 21px; line-height: 1.25; font-weight: 600; }
+.client-icon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #2d3648; color: #fff; }
+.client-icon .mark { width: 20px; }
+.client p span { color: #536072; }
+.mail :focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+
+/* The mail. One class for each element and plain values, so that the rules can move inline. */
+.m-bg { background-color: #e8edf4; border-collapse: collapse; }
+.m-pad { padding: 28px 16px 48px; }
+.m-card { width: 100%; max-width: 600px; background-color: #ffffff; border-radius: 4px; border-collapse: separate; table-layout: fixed; text-align: left; }
+.m-band { background-color: #2d3648; padding: 14px; border-radius: 4px 4px 0 0; }
+.m-tiles { border-collapse: separate; border-spacing: 8px; table-layout: fixed; }
+.m-tile { background-color: #1a202c; border-radius: 4px; color: #ffffff; padding: 18px 0; }
+.m-letter { border-collapse: collapse; font-size: 0; line-height: 0; }
+.m-letter td { padding: 0; }
+.m-on { background-color: #ffffff; }
+.m-img { display: block; width: 100%; height: auto; border: 0; border-radius: 4px; }
+.m-small { padding: 36px 40px 0; }
+.m-small .m-on { background-color: #1a202c; }
+.m-gap { padding: 0 1px 0 0; }
+.m-body { padding: 36px 40px 28px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 17px; line-height: 1.55; color: #1a202c; }
+.m-h1 { margin: 0 0 20px; font-size: 40px; line-height: 1.08; letter-spacing: -1px; font-weight: 700; }
+.m-h2 { margin: 36px 0 12px; font-size: 21px; line-height: 1.3; font-weight: 700; }
+.m-p { margin: 0 0 18px; }
+.m-list { margin: 0 0 20px; padding: 0 0 0 24px; }
+.m-li { margin: 0 0 8px; padding-left: 4px; }
+.m-a { color: #1a202c; text-decoration: underline; overflow-wrap: anywhere; }
+.m-soft { color: #536072; font-size: 14px; font-weight: 400; }
+.m-code { font-family: Menlo, Consolas, monospace; font-size: 14px; overflow-wrap: anywhere; }
+.m-button { margin: 28px 0; border-collapse: separate; }
+.m-button-cell { background-color: #1a202c; border-radius: 4px; }
+.m-button-link { display: block; padding: 16px 26px; color: #ffffff; font-size: 16px; line-height: 1.25; font-weight: 600; text-decoration: none; }
+.m-table { margin: 8px 0 26px; border-collapse: collapse; }
+.m-th { padding: 8px 16px 8px 0; text-align: left; font-size: 13px; font-weight: 600; color: #536072; }
+.m-td { padding: 12px 16px 12px 0; border-top: 1px solid #ccd4de; text-align: left; vertical-align: top; font-size: 16px; line-height: 1.45; }
+.m-first { width: 34%; font-weight: 600; }
+.m-quote { margin: 32px 0 8px; border-collapse: collapse; }
+.m-quote-cell { padding: 18px 20px 2px; background-color: #e8edf4; border-radius: 4px; font-size: 15px; }
+.m-foot { padding: 22px 40px 30px; border-top: 1px solid #ccd4de; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; line-height: 1.5; color: #536072; }
+.m-foot-p { margin: 0 0 8px; }
+.m-foot .m-a { color: #536072; }
+
+/* Dark mail. In a sent mail these rules go in @media (prefers-color-scheme: dark). */
+[data-mode="dark"] .mail { background: #1a202c; color: #fff; color-scheme: dark; }
+[data-mode="dark"] .client { background: #111620; border-color: #2d3648; }
+[data-mode="dark"] .client p span { color: #b7c0cc; }
+[data-mode="dark"] .m-bg { background-color: #1a202c; }
+[data-mode="dark"] .m-card { background-color: #2d3648; }
+[data-mode="dark"] .m-small .m-on { background-color: #ffffff; }
+[data-mode="dark"] .m-body, [data-mode="dark"] .m-a { color: #ffffff; }
+[data-mode="dark"] .m-soft, [data-mode="dark"] .m-th, [data-mode="dark"] .m-foot, [data-mode="dark"] .m-foot .m-a { color: #b7c0cc; }
+[data-mode="dark"] .m-td, [data-mode="dark"] .m-foot { border-color: #566176; }
+[data-mode="dark"] .m-quote-cell { background-color: #1a202c; }
+[data-mode="dark"] .m-button-cell { background-color: #ffffff; }
+[data-mode="dark"] .m-button-link { color: #1a202c; }
+
+@media (max-width: 480px) {
+  .client { padding: 16px 20px; }
+  .m-pad { padding: 0 0 32px; }
+  .m-card, .m-band { border-radius: 0; }
+  .m-band { padding: 10px; }
+  .m-tiles { border-spacing: 5px; }
+  .m-tile { padding: 12px 0; }
+  .m-small { padding: 28px 20px 0; }
+  .m-body { padding: 26px 20px 20px; }
+  .m-h1 { font-size: 34px; }
+  .m-foot { padding: 20px 20px 28px; }
+}

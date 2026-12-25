@@ -73,7 +73,7 @@ Add a short subsection: bump `"version"` in `package.json` (and About until plan
 
 ### Step 3: Project tree
 
-Add `scripts/githooks/` (commit-msg hook) and optionally `.github/workflows/`. Describe `assets/` as icons, logos, screenshots — not “icons” only.
+Add `scripts/githooks/` (commit-msg hook) and optionally `.github/workflows/`. Describe `assets/` as icons, logos, screenshots — not “icons” only. (Since 2026-12-24 the logos and screenshots are in `design/shared/`.)
 
 **Verify**: `grep -n "scripts/" README.md` → match
 

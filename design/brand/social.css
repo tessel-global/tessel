@@ -1,0 +1,132 @@
+/* Pages of design/brand/social.mjs. Artwork uses fixed pixels, because its size is fixed. */
+h1, h2, p { margin: 0; }
+img, svg, iframe { display: block; border: 0; }
+.so-art { overflow: hidden; background: var(--navy); color: var(--white); }
+.so-art main { position: relative; overflow: hidden; --g: 17px; }
+.so-art h1 { font-weight: 700; line-height: 1; letter-spacing: -.035em; }
+.so-art p { line-height: 1.2; color: var(--label); }
+
+.cell { position: relative; display: grid; place-items: center; overflow: hidden; min-width: 0; min-height: 0; border-radius: 4px; background: var(--ink); box-shadow: var(--shadow); }
+.cell img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* Keeps the boat in a narrow tile, and the date stamp of the tape out of a wide one. */
+.cell img[src*='harbor'] { object-position: 24% 50%; }
+.cell img[src*='tape'] { object-position: 50% 15%; }
+.cell .letter { width: 54%; height: auto; }
+.cell .icon { width: 72px; height: 72px; }
+.app { width: calc(450px * var(--z)); height: calc(600px * var(--z)); overflow: hidden; border-radius: 12px; background: var(--navy); box-shadow: 0 24px 60px rgb(0 0 0 / .5); }
+.app iframe { width: 450px; height: 600px; transform: scale(var(--z)); transform-origin: 0 0; }
+
+/* Link pictures */
+.og-home { background: var(--ink); }
+.og-home .copy { position: absolute; left: 60px; top: 60px; bottom: 56px; width: 560px; display: flex; flex-direction: column; }
+.og-home .wordmark { width: 230px; height: auto; }
+.og-home h1 { margin-top: auto; font-size: 92px; }
+.og-home p { margin-top: 28px; font-size: 37px; }
+/* The top edge cuts the logo of the window, so the picture has one logo. The Convert button stays in view. */
+.og-home .app { --z: 1.12; position: absolute; right: 60px; bottom: 60px; }
+
+.og-release { display: grid; grid-template: repeat(3, 1fr) / repeat(6, 1fr); gap: var(--g); padding: 48px; }
+.og-release .name { display: contents; }
+.og-release > .cell { grid-area: 2 / 5 / 4 / 7; }
+.release { grid-area: 2 / 1 / 4 / 5; display: flex; flex-direction: column; justify-content: space-between; padding: 26px 34px 30px; border-radius: 4px; background: var(--white); box-shadow: var(--shadow); }
+.release h1 { font-size: 208px; line-height: .8; letter-spacing: -.055em; color: var(--ink); }
+.release h1 span { display: block; margin-bottom: 20px; font-size: 42px; line-height: 1; letter-spacing: -.01em; }
+.release p { font-size: 40px; color: var(--ink); }
+
+.github-preview { display: grid; grid-template-rows: 178px 178px 1fr; gap: var(--g); padding: 64px; }
+.github-preview .strip, .github-preview .name { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--g); }
+.about { align-self: end; display: grid; gap: 14px; }
+.about h1 { font-size: 58px; letter-spacing: -.03em; }
+.about p { font-size: 36px; }
+
+/* Posts */
+.post-2x2 { padding: 60px; display: flex; flex-direction: column; justify-content: space-between; }
+.post-2x2 h1 { font-size: 132px; }
+.post-2x2 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--g); aspect-ratio: 16 / 9; }
+.post-2x2 footer { display: flex; justify-content: space-between; align-items: center; }
+.post-2x2 .wordmark { width: 300px; height: auto; }
+.post-2x2 footer p { font-size: 40px; }
+
+.post-3x3 { padding: 60px; display: flex; flex-direction: column; justify-content: space-between; background: var(--navy); }
+.post-3x3 .grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 226px; gap: var(--g); }
+.post-3x3 h1 { font-size: 108px; }
+
+.post-portrait { background: var(--white); color: var(--ink); padding: 64px; }
+.post-portrait h1 { font-size: 138px; }
+.post-portrait p { position: absolute; left: 64px; bottom: 56px; font-size: 50px; line-height: 1.3; color: var(--ink); }
+.post-portrait .app { --z: 1.46; position: absolute; right: 64px; bottom: 64px; border-radius: 16px; box-shadow: 0 24px 50px rgb(0 0 0 / .3); }
+
+.story .wall { position: absolute; left: 40px; right: 40px; top: -89px; display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 322px; gap: var(--g); }
+.story .say { grid-area: 4 / 1 / 6 / 4; display: flex; flex-direction: column; justify-content: space-between; padding: 52px 54px 56px; border-radius: 4px; background: var(--white); box-shadow: var(--shadow); }
+.story h1 { font-size: 146px; color: var(--ink); }
+.story .say p { font-size: 50px; color: var(--ink); }
+.story .cell .icon { width: 110px; height: 110px; }
+
+.guides p { position: absolute; display: grid; place-items: center; color: var(--ink); font-size: 44px; }
+.guides b { padding: 10px 24px; border-radius: 4px; background: var(--white); }
+.story .guides p { left: 0; right: 0; background: rgb(26 32 44 / .72); }
+.story .guides .top { top: 0; height: 250px; border-bottom: 4px dashed var(--white); }
+.story .guides .bottom { bottom: 0; height: 340px; border-top: 4px dashed var(--white); }
+
+/* Profile */
+.avatar { display: grid; place-items: center; background: linear-gradient(#485365, #1c222e); }
+.avatar .mark { width: 212px; height: 212px; filter: drop-shadow(0 2px 2px rgb(0 0 0 / .5)); }
+
+.x-header h1 { position: absolute; left: 60px; top: 52px; width: 600px; font-size: 90px; }
+.x-header .grid { position: absolute; left: 700px; top: 0; bottom: 0; width: 860px; display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); gap: var(--g); padding: 17px 0; }
+
+.linkedin-cover h1 { position: absolute; left: 236px; top: 34px; width: 460px; font-size: 62px; }
+.linkedin-cover .strip { position: absolute; right: -30px; top: 17px; bottom: 17px; width: 456px; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--g); }
+
+.youtube-banner { --g: 24px; }
+.youtube-banner .wall { position: absolute; left: 0; top: -83px; width: 2560px; display: grid; grid-template-columns: 483px repeat(3, 1fr) 483px; grid-template-rows: 272px 272px 423px 272px 272px; gap: var(--g); }
+.youtube-banner .cell { border-radius: 6px; }
+.youtube-banner .cell .icon { width: 96px; height: 96px; }
+.youtube-banner .say { grid-column: 2 / 5; display: grid; place-content: center; justify-items: center; gap: 54px; border-radius: 6px; background: var(--ink); box-shadow: var(--shadow); }
+.youtube-banner .wordmark { width: 1010px; height: auto; }
+.youtube-banner h1 { font-size: 76px; letter-spacing: -.03em; }
+.youtube-banner .guides p { top: 508px; height: 424px; place-items: end center; border: 5px dashed var(--white); }
+.youtube-banner .guides .strip { left: 0; right: 0; }
+.youtube-banner .guides .safe { left: 507px; width: 1546px; }
+.youtube-banner .guides b { position: absolute; top: -110px; }
+.youtube-banner .guides .strip b { left: 20px; }
+
+/* The profile page */
+.so-page { background: #e9edf2; color: var(--ink); font-size: 16px; line-height: 1.45; }
+.so-page main { max-width: 1320px; margin: 0 auto; padding: clamp(32px, 5vw, 64px) clamp(16px, 4vw, 48px) 80px; display: grid; gap: 28px; align-items: start; }
+.so-page header { display: grid; gap: 12px; margin-bottom: 12px; }
+.so-page h1 { font-size: clamp(34px, 4.6vw, 60px); line-height: 1.04; letter-spacing: -.03em; }
+.so-page header p { font-size: 19px; max-width: 36em; }
+.so-page h2 { font-size: 24px; line-height: 1.2; }
+.side { display: grid; gap: 28px; min-width: 0; }
+@media (min-width: 1000px) { .so-page main { grid-template-columns: 1.12fr 1fr; } .so-page header { grid-column: 1 / -1; } }
+.net { min-width: 0; padding-bottom: 24px; overflow: hidden; border-radius: 8px; background: var(--white); }
+.net > :not(.art, .crop) { margin-left: clamp(16px, 2.4vw, 24px); margin-right: clamp(16px, 2.4vw, 24px); }
+.net p { color: #3d4859; }
+.art { container-type: inline-size; aspect-ratio: var(--w) / var(--h); overflow: hidden; background: var(--navy); }
+/* The scale as a number: the width of the box divided by the width of the artwork. */
+.art iframe { width: calc(var(--w) * 1px); height: calc(var(--h) * 1px); transform: scale(tan(atan2(100cqw, calc(var(--w) * 1px)))); transform-origin: 0 0; }
+.face { flex: none; width: 48px; border-radius: 50%; }
+.who { display: flex; align-items: end; justify-content: space-between; }
+.follow { display: inline-block; padding: 9px 20px; border-radius: 99px; background: var(--ink); color: var(--white); font-weight: 600; }
+.link { overflow-wrap: anywhere; font-weight: 600; }
+.is-x > p { margin-top: 8px; }
+.is-x .who { align-items: start; margin-bottom: 14px; }
+.is-x .who .face { width: 22.4%; margin-top: -11%; outline: 4px solid var(--white); }
+.is-x .follow { margin-top: 12px; }
+.is-x article { margin-top: 24px; padding-top: 22px; border-top: 1px solid #d5dbe3; }
+.is-x article .art:not(.face) { margin: 14px 0 10px; border-radius: 12px; }
+.by { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.is-linkedin .who { margin-top: -8%; margin-bottom: 12px; }
+.is-linkedin .who .face { width: 15%; border-radius: 0; outline: 3px solid var(--white); }
+.is-linkedin .follow { margin-top: 14px; }
+/* A computer shows the middle strip of the banner: 2560 x 423. */
+.crop { aspect-ratio: 2560 / 423; overflow: hidden; }
+.crop .art { margin-top: -19.86%; }
+.is-youtube .who { justify-content: flex-start; align-items: center; gap: 20px; margin-top: 22px; }
+.is-youtube .who .face { width: clamp(76px, 9vw, 120px); }
+.is-youtube .follow { margin-top: 12px; }
+.is-small { padding-top: 22px; }
+.is-small div:not(.art) { display: flex; flex-wrap: wrap; align-items: end; gap: 28px; margin-top: 18px; }
+.is-small figure { margin: 0; }
+.is-small figcaption { margin-top: 8px; font-size: 14px; color: #3d4859; }

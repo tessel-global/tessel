@@ -18,6 +18,7 @@
 - **Depends on**: none
 - **Category**: direction
 - **Planned at**: commit `f14caf4`, 2026-08-27
+- **Design**: page `move` of design `2-next` (`npm run design`, then `/lab/?d=2-next&p=move`). When this ships, follow "When a plan ships" in `design/README.md`
 
 ## Why this matters
 

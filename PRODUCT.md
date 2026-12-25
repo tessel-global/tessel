@@ -28,6 +28,10 @@ Geometric, compact, direct. The block wordmark and the 450×600 window are the s
 
 Not a nonlinear editor (no timeline, no trimming UI). Not a cloud mosaic or “upload your clips” web app. Not a photo collage maker. Not a SaaS dashboard or marketing landing.
 
+## Designs
+
+The current app, the next version and the brand are in the design lab: `npm run design`, described in `design/README.md`.
+
 ## Design Principles
 
 - The grid is the work surface; everything else is secondary.

@@ -1,0 +1,24 @@
+/* Pages of design/brand/icon-options.mjs, on top of identity.css. The grey ground shows dark and light icons. */
+.opts { padding: clamp(36px, 4vw, 60px) 0; border-top: 1px solid var(--line); }
+.opts header { display: grid; gap: 8px; margin-bottom: 28px; max-width: 40em; color: var(--label); }
+.opts h2 { color: var(--white); }
+.opt-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 32px var(--gap); }
+.opt-art { display: grid; justify-items: center; gap: 6px; padding: 14px 14px 18px; border-radius: 4px; background: #9aa3b0; }
+.opt-art span, .pick-sizes span { display: flex; align-items: center; gap: 14px; }
+.opt figcaption { display: flex; gap: 12px; align-items: start; margin-top: 12px; }
+.opt figcaption b, .pick h2 b { flex: none; padding: 3px 8px; border-radius: 4px; background: var(--white); color: var(--ink); font-size: 14px; line-height: 1.4; letter-spacing: 0; }
+.opt strong { display: block; color: var(--white); font-size: 16px; }
+
+.pick { display: grid; justify-items: center; gap: 24px 40px; padding: 40px 0; border-top: 1px solid var(--line); }
+.pick > img { max-width: 100%; height: auto; }
+.pick-say { display: grid; gap: 16px; align-content: center; color: var(--label); justify-self: stretch; }
+.pick h2 { display: flex; align-items: center; gap: 14px; color: var(--white); }
+.pick-sizes { display: flex; flex-wrap: wrap; gap: 12px; }
+.pick-sizes span { padding: 10px 16px; border-radius: 4px; background: #9aa3b0; }
+.pick-docks { display: grid; gap: var(--gap); justify-self: stretch; }
+.pick-dock { display: grid; align-items: end; justify-items: center; height: 170px; border-radius: 4px; background-size: cover; background-position: 50% 60%; }
+.pick-dock > div { display: flex; align-items: center; gap: 9px; margin-bottom: 12px; padding: 7px 10px; border-radius: 20px; background: rgb(190 200 214 / .55); }
+.pick-dock i { width: 58px; height: 58px; border-radius: 13px; background: #8a93a1; }
+.pick-dock img { margin: -7px; }
+@media (max-width: 480px) { .pick-dock i:first-child, .pick-dock i:last-child { display: none; } }
+@media (min-width: 1100px) { .pick { grid-template-columns: 320px 1fr 420px; align-items: center; } }
