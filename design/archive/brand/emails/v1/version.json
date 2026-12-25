@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "note": "First version in the lab",
+  "commit": "5c9c137",
+  "pages": [
+    "mail-confirm",
+    "mail-release",
+    "mail-security",
+    "mail-support",
+    "mail-bug",
+    "mail-unsubscribed"
+  ]
+}

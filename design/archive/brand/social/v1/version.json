@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "note": "First version in the lab",
+  "commit": "5c9c137",
+  "pages": [
+    "og-home",
+    "og-release",
+    "github-preview",
+    "post-2x2",
+    "post-3x3",
+    "post-portrait",
+    "story",
+    "story-guides",
+    "profile-page",
+    "avatar",
+    "x-header",
+    "linkedin-cover",
+    "youtube-banner",
+    "youtube-guides"
+  ]
+}

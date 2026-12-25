@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tessel: Style sheet</title>
+<link rel="stylesheet" href="/archive/assets/tokens.e5940762ad59.css">
+<link rel="stylesheet" href="/archive/assets/identity.579cc641a3fe.css">
+<script src="/archive/assets/page.7e6525b3419b.js" defer></script>
+</head>
+<body class="id-style-sheet">
+
+<main class="sheet">
+  <header class="plain-top"><h1>Style sheet</h1><p class="lead">Two dark blues, white and small corners. Colour comes from the clips.</p></header>
+  <ul class="colours" aria-label="Colours">
+    <li class="c-navy" style="background:#2d3648;color:#fff"><b>Navy</b><code>#2d3648</code><span>The window</span></li>
+    <li class="c-ink" style="background:#1a202c;color:#fff"><b>Ink</b><code>#1a202c</code><span>Cells. Text on white</span></li>
+    <li class="c-white" style="background:#fff;color:#1a202c"><b>White</b><code>#fff</code><span>The main action. Text on navy</span></li>
+    <li class="c-label" style="background:#e8edf4;color:#1a202c"><b>Label</b><code>#e8edf4</code><span>Names of fields</span></li>
+    <li class="c-soft" style="background:#b7c0cc;color:#1a202c"><b>Soft</b><code>#b7c0cc</code><span>Second text</span></li>
+    <li class="c-danger" style="background:#ff4444;color:#1a202c"><b>Danger</b><code>#ff4444</code><span>Remove, on hover only</span></li></ul>
+  
+  <section class="part ">
+    <div class="part-say"><h2>Contrast</h2><p>The page calculates these values from the colours above. Text needs 4.5:1, an icon needs 3:1.</p><p>A cell is close to the window in colour. The shadow and the plus make it visible.</p></div>
+    <div class="part-show">
+    <div class="table contrast"><table><thead><tr><th>Pair</th><th>Used for</th><th>Contrast</th><th>Result</th></tr></thead><tbody>
+      <tr><td><span class="pair-chip" style="color:#fff;background:#2d3648" aria-hidden="true">Aa</span>white on navy</td><td>Text in the window</td><td><b>12.1:1</b></td><td>Passes 4.5:1</td></tr>
+      <tr><td><span class="pair-chip" style="color:#fff;background:#1a202c" aria-hidden="true">Aa</span>white on ink</td><td>File names, selects</td><td><b>16.3:1</b></td><td>Passes 4.5:1</td></tr>
+      <tr><td><span class="pair-chip" style="color:#1a202c;background:#fff" aria-hidden="true">Aa</span>ink on white</td><td>Convert</td><td><b>16.3:1</b></td><td>Passes 4.5:1</td></tr>
+      <tr><td><span class="pair-chip" style="color:#e8edf4;background:#2d3648" aria-hidden="true">Aa</span>label on navy</td><td>Field labels</td><td><b>10.3:1</b></td><td>Passes 4.5:1</td></tr>
+      <tr><td><span class="pair-chip" style="color:#b7c0cc;background:#2d3648" aria-hidden="true">Aa</span>soft on navy</td><td>Advanced</td><td><b>6.5:1</b></td><td>Passes 4.5:1</td></tr>
+      <tr><td><span class="pair-chip" style="color:#b7c0cc;background:#1a202c" aria-hidden="true">Aa</span>soft on ink</td><td>Second text in a cell</td><td><b>8.8:1</b></td><td>Passes 4.5:1</td></tr>
+      <tr><td><span class="pair-chip" style="color:#fff;background:#ff4444" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true"><path d="M18.9991 19L5 5.00098" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M19 5L5.00092 18.999" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></span>white on danger</td><td>The cross on Remove, an icon</td><td><b>3.4:1</b></td><td>Passes 3:1</td></tr>
+      <tr><td><span class="pair-chip" style="color:#1a202c;background:#2d3648" aria-hidden="true"><i></i></span>ink on navy</td><td>A cell on the window</td><td><b>1.3:1</b></td><td>Not text</td></tr></tbody></table></div></div>
+  </section>
+  
+  <section class="part ">
+    <div class="part-say"><h2>Type</h2><p>The font of the system, so the app looks at home on each one. Controls use short upper case labels with letter spacing. Headlines and sentences do not.</p></div>
+    <div class="part-show">
+    <ul class="type"><li><p class="is-head" style="--size:72px;font-weight:700">Fill the grid</p><small>Headlines outside the app<br>72 px, 700</small></li><li><p class="is-head" style="--size:40px;font-weight:700">Shorter clips wait on black</p><small>Section headings outside the app<br>40 px, 700</small></li><li><p class="" style="--size:18px;font-weight:400">Drop clips on the cells, then convert.</p><small>Text outside the app<br>18 px, 400</small></li><li><p class="" style="--size:32px;font-weight:600">64%</p><small>Progress<br>32 px, 600</small></li><li><p class="is-caps" style="--size:20px;font-weight:500;letter-spacing:2px">Convert</p><small>Main button<br>20 px, 500</small></li><li><p class="is-caps" style="--size:18px;font-weight:500;letter-spacing:2px">Select videos</p><small>Instruction<br>18 px, 500</small></li><li><p class="is-caps" style="--size:13px;font-weight:500;letter-spacing:1px">2×2</p><small>Grid switch<br>13 px, 500</small></li><li><p class="is-caps" style="--size:12px;font-weight:600;letter-spacing:1.44px">Advanced</p><small>Second button<br>12 px, 600</small></li><li><p class="is-caps" style="--size:11px;font-weight:600;letter-spacing:0.88px">Resolution</p><small>Field label<br>11 px, 600</small></li><li><p class="" style="--size:11px;font-weight:500">harbor-dawn.mp4</p><small>File name<br>11 px, 500</small></li></ul></div>
+  </section>
+  
+  <section class="part ">
+    <div class="part-say"><h2>Space</h2><p>17 px between cells is the value to remember. The others are steps inside the window.</p></div>
+    <div class="part-show">
+    <ul class="spaces"><li><i style="width:4px"></i><b>4</b><span>Label to field</span></li><li><i style="width:8px"></i><b>8</b><span>Between footer buttons</span></li><li><i style="width:10px"></i><b>10</b><span>Between fields</span></li><li><i style="width:17px"></i><b>17</b><span>Between cells</span></li><li><i style="width:30px"></i><b>30</b><span>Edge of the window</span></li></ul></div>
+  </section>
+  
+  <section class="part ">
+    <div class="part-say"><h2>Corners and shadow</h2><p>4 px is the corner of the app. Only floating parts are rounder.</p></div>
+    <div class="part-show">
+    <ul class="corners"><li><i style="border-top-left-radius:8px"></i><b>2 px</b><span>Option in a list</span></li><li><i style="border-top-left-radius:16px"></i><b>4 px</b><span>Cells, buttons, fields</span></li><li><i style="border-top-left-radius:24px"></i><b>6 px</b><span>Open list</span></li><li><i style="border-top-left-radius:32px"></i><b>8 px</b><span>Dialog</span></li></ul>
+    <p class="fine">Corners are drawn four times larger.</p>
+    <ul class="shadows"><li style="box-shadow:0 6px 14px rgb(0 0 0 / .32)"><b>Cells and Convert</b><code>0 6px 14px rgb(0 0 0 / .32)</code></li><li style="box-shadow:0 12px 28px rgb(0 0 0 / .45)"><b>Open list</b><code>0 12px 28px rgb(0 0 0 / .45)</code></li><li style="box-shadow:0 24px 40px rgb(0 0 0 / .45)"><b>Dialog</b><code>0 24px 40px rgb(0 0 0 / .45)</code></li></ul></div>
+  </section>
+  
+  <section class="part ">
+    <div class="part-say"><h2>Icons</h2><p>Hugeicons, with a line of 1.5 on a grid of 24. The app uses seven.</p></div>
+    <div class="part-show">
+    <ul class="icons"><li><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true"><path d="M12.001 4.00101V20.001" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M20.001 12.001L4.00098 12.001" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Empty cell</span></li><li><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true"><path d="M5 14L8.5 17.5L19 6.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Filled, no preview</span></li><li><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true"><path d="M18.9991 19L5 5.00098" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M19 5L5.00092 18.999" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Remove, close</span></li><li><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true"><path d="M2.99982 12.0002H10.9998" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M13.9998 5.00015L20.9998 5.00015" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M11.9998 19.0002L20.9998 19.0002" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M2.99982 5.00015H9.99982M9.99982 5.00015V3.00015M9.99982 5.00015V7.00015" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M2.99982 19.0002H7.99982M7.99982 19.0002V17.0002M7.99982 19.0002V21.0002" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M14.9998 12.0002L20.9998 12.0002M14.9998 12.0002V10.0002M14.9998 12.0002V14.0002" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Advanced</span></li><li><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true"><path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>Open a list</span></li><li><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true"><path d="M4.31802 19.682C5.63604 21 7.75736 21 12 21C16.2426 21 18.364 21 19.682 19.682C21 18.364 21 16.2426 21 12C21 7.75736 21 5.63604 19.682 4.31802C18.364 3 16.2426 3 12 3C7.75736 3 5.63604 3 4.31802 4.31802C3 5.63604 3 7.75736 3 12C3 16.2426 3 18.364 4.31802 19.682Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><path d="M12 3V21" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M21.0059 11.9941H3.00586" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg><span>2×2</span></li><li><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true"><path d="M9.00034 3.50019V20.5311M15.0003 3.03125V20.5311M20.5 15L3.5 15M20.5 9L3.5 9.00004" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M4.31802 19.682C5.63604 21 7.75736 21 12 21C16.2426 21 18.364 21 19.682 19.682C21 18.364 21 16.2426 21 12C21 7.75736 21 5.63604 19.682 4.31802C18.364 3 16.2426 3 12 3C7.75736 3 5.63604 3 4.31802 4.31802C3 5.63604 3 7.75736 3 12C3 16.2426 3 18.364 4.31802 19.682Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/></svg><span>3×3</span></li></ul></div>
+  </section>
+</main>
+</body>
+</html>

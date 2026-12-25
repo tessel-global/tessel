@@ -1,0 +1,26 @@
+/* 2. Next: what the open plans change, on top of app/css/style.css. When a plan ships, delete its part here. */
+
+/* Plan 077: the picture in a cell follows Fit. */
+#video-grid.fit-crop .cell-preview { object-fit: cover; }
+
+/* Plan 080: a cell takes the keyboard focus. */
+.dropzone:focus { outline: none; }
+.dropzone:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+
+/* Plan 081: Clear stands beside the grid switch, quiet, and only when there is something to clear. */
+.grid-toggle { position: relative; }
+#clear-grid { position: absolute; right: 0; top: 0; width: auto; height: 36px; }
+main:not(:has(.dropzone.file)) #clear-grid { display: none; }
+
+/* Proposal without a plan: the message stands above the buttons. Now it covers the word Convert. */
+#toast { bottom: 126px; }
+
+/* Proposal without a plan: the window can grow, and the grid takes the space. --rest is the height of all that is not grid. */
+:root { --rest: 345px; --wide: max(390px, calc((100vh - var(--rest)) * 16 / 9)); }
+.main-block, .grid-toggle, .footer-block { width: 100%; max-width: var(--wide); margin-inline: auto; }
+@media (min-width: 700px) {
+  :root { --rest: 301px; }
+  .footer-block { flex-direction: row; }
+  .footer-block .button-secondary { flex: 0 0 170px; height: 50px; }
+  #toast { bottom: 82px; }
+}

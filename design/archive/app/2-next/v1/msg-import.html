@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="vieport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline'" />
+        <link rel="stylesheet" href="/archive/assets/style.fa7af7ece6aa.css">
+        <title>Tessel</title>
+    <link rel="stylesheet" href="/archive/assets/lab.5dc4d0258bb8.css"><link rel="stylesheet" href="/archive/assets/next.ec39d41fc760.css"></head>
+    <body>
+        <!-- hugeicons-sprite -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="hi-sprite" width="0" height="0" aria-hidden="true" focusable="false"><symbol id="hi-add-01" viewBox="0 0 24 24" fill="none"><path d="M12.001 4.00101V20.001" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /><path d="M20.001 12.001L4.00098 12.001" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /></symbol><symbol id="hi-tick-02" viewBox="0 0 24 24" fill="none"><path d="M5 14L8.5 17.5L19 6.5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /></symbol><symbol id="hi-cancel-01" viewBox="0 0 24 24" fill="none"><path d="M18.9991 19L5 5.00098" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /><path d="M19 5L5.00092 18.999" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /></symbol><symbol id="hi-sliders-horizontal" viewBox="0 0 24 24" fill="none"><path d="M2.99982 12.0002H10.9998" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /><path d="M13.9998 5.00015L20.9998 5.00015" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /><path d="M11.9998 19.0002L20.9998 19.0002" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /><path d="M2.99982 5.00015H9.99982M9.99982 5.00015V3.00015M9.99982 5.00015V7.00015" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /><path d="M2.99982 19.0002H7.99982M7.99982 19.0002V17.0002M7.99982 19.0002V21.0002" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /><path d="M14.9998 12.0002L20.9998 12.0002M14.9998 12.0002V10.0002M14.9998 12.0002V14.0002" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /></symbol><symbol id="hi-arrow-down-01" viewBox="0 0 24 24" fill="none"><path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /></symbol><symbol id="hi-grid-2x2" viewBox="0 0 24 24" fill="none"><path d="M4.31802 19.682C5.63604 21 7.75736 21 12 21C16.2426 21 18.364 21 19.682 19.682C21 18.364 21 16.2426 21 12C21 7.75736 21 5.63604 19.682 4.31802C18.364 3 16.2426 3 12 3C7.75736 3 5.63604 3 4.31802 4.31802C3 5.63604 3 7.75736 3 12C3 16.2426 3 18.364 4.31802 19.682Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5" /><path d="M12 3V21" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /><path d="M21.0059 11.9941H3.00586" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /></symbol><symbol id="hi-grid-3x3" viewBox="0 0 24 24" fill="none"><path d="M9.00034 3.50019V20.5311M15.0003 3.03125V20.5311M20.5 15L3.5 15M20.5 9L3.5 9.00004" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" /><path d="M4.31802 19.682C5.63604 21 7.75736 21 12 21C16.2426 21 18.364 21 19.682 19.682C21 18.364 21 16.2426 21 12C21 7.75736 21 5.63604 19.682 4.31802C18.364 3 16.2426 3 12 3C7.75736 3 5.63604 3 4.31802 4.31802C3 5.63604 3 7.75736 3 12C3 16.2426 3 18.364 4.31802 19.682Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5" /></symbol></svg>
+        <!-- /hugeicons-sprite -->
+        <header>
+            <div class="header-block container">
+                <a class="logo" href="#">
+                    <span class="sr">Tessel</span>
+                    <svg width="195" height="39" viewBox="0 0 365 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M61.25 68.25H47.1875V26.0625H5V12H61.25V68.25Z" fill="white"/>
+                        <path d="M120.75 12V26.0625H78.5625V33.0938H120.75V47.1562H78.5625V54.1875H120.75V68.25H64.5V12H120.75Z" fill="white"/>
+                        <path d="M180.516 12V26.0625H138.328V33.0938H180.516V68.25H124.266V54.1875H166.453V47.1562H124.266V12H180.516Z" fill="white"/>
+                        <path d="M240.281 12V26.0625H198.094V33.0938H240.281V68.25H184.031V54.1875H226.219V47.1562H184.031V12H240.281Z" fill="white"/>
+                        <path d="M300.047 12V26.0625H257.859V33.0938H300.047V47.1562H257.859V54.1875H300.047V68.25H243.797V12H300.047Z" fill="white"/>
+                        <path d="M304 12H318.062V54.1875H360.25V68.25H304V12Z" fill="white"/>
+                    </svg>
+                </a>
+            </div>
+        </header>
+        <main id="content" role="main">
+            <p class="instruction">Select Videos</p>
+            <div class="grid-toggle">
+                <button type="button" id="grid-2x2" class="grid-btn active">
+                    <svg class="hi" width="16" height="16" aria-hidden="true" focusable="false"><use href="#hi-grid-2x2"/></svg>
+                    2×2
+                </button>
+                <button type="button" id="grid-3x3" class="grid-btn">
+                    <svg class="hi" width="16" height="16" aria-hidden="true" focusable="false"><use href="#hi-grid-3x3"/></svg>
+                    3×3
+                </button>
+            </div>
+            <div class="main-block container grid-2x2" id="video-grid">
+                <div class="dropzone empty" id="video-1-1">
+                    <span class="dropzone-icon empty-icon"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-add-01"/></svg></span>
+                    <span class="dropzone-icon file-icon hidden"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-tick-02"/></svg></span>
+                    <video class="cell-preview hidden" muted playsinline preload="metadata" aria-hidden="true"></video>
+                    <span class="file-label hidden"></span>
+                    <button type="button" class="close-btn hidden" data-video="1" aria-label="Remove clip"><svg class="hi" width="14" height="14" aria-hidden="true" focusable="false"><use href="#hi-cancel-01"/></svg></button>
+                </div>
+                <div class="dropzone empty" id="video-2-1">
+                    <span class="dropzone-icon empty-icon"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-add-01"/></svg></span>
+                    <span class="dropzone-icon file-icon hidden"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-tick-02"/></svg></span>
+                    <video class="cell-preview hidden" muted playsinline preload="metadata" aria-hidden="true"></video>
+                    <span class="file-label hidden"></span>
+                    <button type="button" class="close-btn hidden" data-video="2" aria-label="Remove clip"><svg class="hi" width="14" height="14" aria-hidden="true" focusable="false"><use href="#hi-cancel-01"/></svg></button>
+                </div>
+                <div class="dropzone empty" id="video-3-1">
+                    <span class="dropzone-icon empty-icon"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-add-01"/></svg></span>
+                    <span class="dropzone-icon file-icon hidden"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-tick-02"/></svg></span>
+                    <video class="cell-preview hidden" muted playsinline preload="metadata" aria-hidden="true"></video>
+                    <span class="file-label hidden"></span>
+                    <button type="button" class="close-btn hidden" data-video="3" aria-label="Remove clip"><svg class="hi" width="14" height="14" aria-hidden="true" focusable="false"><use href="#hi-cancel-01"/></svg></button>
+                </div>
+                <div class="dropzone empty" id="video-4-1">
+                    <span class="dropzone-icon empty-icon"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-add-01"/></svg></span>
+                    <span class="dropzone-icon file-icon hidden"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-tick-02"/></svg></span>
+                    <video class="cell-preview hidden" muted playsinline preload="metadata" aria-hidden="true"></video>
+                    <span class="file-label hidden"></span>
+                    <button type="button" class="close-btn hidden" data-video="4" aria-label="Remove clip"><svg class="hi" width="14" height="14" aria-hidden="true" focusable="false"><use href="#hi-cancel-01"/></svg></button>
+                </div>
+                <div class="dropzone empty hidden" id="video-5-1">
+                    <span class="dropzone-icon empty-icon"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-add-01"/></svg></span>
+                    <span class="dropzone-icon file-icon hidden"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-tick-02"/></svg></span>
+                    <video class="cell-preview hidden" muted playsinline preload="metadata" aria-hidden="true"></video>
+                    <span class="file-label hidden"></span>
+                    <button type="button" class="close-btn hidden" data-video="5" aria-label="Remove clip"><svg class="hi" width="14" height="14" aria-hidden="true" focusable="false"><use href="#hi-cancel-01"/></svg></button>
+                </div>
+                <div class="dropzone empty hidden" id="video-6-1">
+                    <span class="dropzone-icon empty-icon"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-add-01"/></svg></span>
+                    <span class="dropzone-icon file-icon hidden"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-tick-02"/></svg></span>
+                    <video class="cell-preview hidden" muted playsinline preload="metadata" aria-hidden="true"></video>
+                    <span class="file-label hidden"></span>
+                    <button type="button" class="close-btn hidden" data-video="6" aria-label="Remove clip"><svg class="hi" width="14" height="14" aria-hidden="true" focusable="false"><use href="#hi-cancel-01"/></svg></button>
+                </div>
+                <div class="dropzone empty hidden" id="video-7-1">
+                    <span class="dropzone-icon empty-icon"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-add-01"/></svg></span>
+                    <span class="dropzone-icon file-icon hidden"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-tick-02"/></svg></span>
+                    <video class="cell-preview hidden" muted playsinline preload="metadata" aria-hidden="true"></video>
+                    <span class="file-label hidden"></span>
+                    <button type="button" class="close-btn hidden" data-video="7" aria-label="Remove clip"><svg class="hi" width="14" height="14" aria-hidden="true" focusable="false"><use href="#hi-cancel-01"/></svg></button>
+                </div>
+                <div class="dropzone empty hidden" id="video-8-1">
+                    <span class="dropzone-icon empty-icon"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-add-01"/></svg></span>
+                    <span class="dropzone-icon file-icon hidden"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-tick-02"/></svg></span>
+                    <video class="cell-preview hidden" muted playsinline preload="metadata" aria-hidden="true"></video>
+                    <span class="file-label hidden"></span>
+                    <button type="button" class="close-btn hidden" data-video="8" aria-label="Remove clip"><svg class="hi" width="14" height="14" aria-hidden="true" focusable="false"><use href="#hi-cancel-01"/></svg></button>
+                </div>
+                <div class="dropzone empty hidden" id="video-9-1">
+                    <span class="dropzone-icon empty-icon"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-add-01"/></svg></span>
+                    <span class="dropzone-icon file-icon hidden"><svg class="hi" width="24" height="24" aria-hidden="true" focusable="false"><use href="#hi-tick-02"/></svg></span>
+                    <video class="cell-preview hidden" muted playsinline preload="metadata" aria-hidden="true"></video>
+                    <span class="file-label hidden"></span>
+                    <button type="button" class="close-btn hidden" data-video="9" aria-label="Remove clip"><svg class="hi" width="14" height="14" aria-hidden="true" focusable="false"><use href="#hi-cancel-01"/></svg></button>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <div class="footer-block container">
+                <button type="button" class="button-secondary" id="advanced-settings-open">
+                    <svg class="hi" width="16" height="16" aria-hidden="true" focusable="false"><use href="#hi-sliders-horizontal"/></svg>
+                    Advanced
+                </button>
+                <button class="button" id="convert" type="submit">Convert</button>
+            </div>
+        </footer>
+        <dialog id="advanced-settings" aria-labelledby="advanced-settings-title">
+            <div class="dialog-header">
+                <h2 id="advanced-settings-title">Advanced</h2>
+                <button type="button" class="dialog-close" id="advanced-settings-close" aria-label="Close">
+                    <svg class="hi" width="18" height="18" aria-hidden="true" focusable="false"><use href="#hi-cancel-01"/></svg>
+                </button>
+            </div>
+            <div class="output-settings" role="group" aria-label="Output settings">
+                <div class="output-field">
+                    <span class="output-field-label">Resolution</span>
+                    <select id="output-resolution">
+                        <option value="1280x720" selected>1280×720</option>
+                        <option value="1920x1080">1920×1080</option>
+                    </select>
+                </div>
+                <div class="output-field">
+                    <span class="output-field-label">Audio</span>
+                    <select id="output-audio">
+                        <option value="none" selected>Mute</option>
+                        <option value="first">First clip</option>
+                    </select>
+                </div>
+                <div class="output-field">
+                    <span class="output-field-label">Fit</span>
+                    <select id="output-fit">
+                        <option value="letterbox" selected>Letterbox</option>
+                        <option value="crop">Crop</option>
+                    </select>
+                </div>
+                <div class="output-field">
+                    <span class="output-field-label">Duration</span>
+                    <select id="output-duration">
+                        <option value="longest" selected>Full length</option>
+                        <option value="5">5 seconds</option>
+                        <option value="15">15 seconds</option>
+                        <option value="30">30 seconds</option>
+                        <option value="60">60 seconds</option>
+                    </select>
+                </div>
+                <div class="output-field">
+                    <span class="output-field-label">Pad</span>
+                    <select id="output-pad">
+                        <option value="black" selected>Black</option>
+                        <option value="freeze">Freeze</option>
+                    </select>
+                </div>
+            </div>
+            <button type="button" class="button-secondary dialog-done" id="advanced-settings-done">Done</button>
+        </dialog>
+        <div id="overlay">
+            <p class="instruction">Converting</p>
+            <p id="progress-text">0%</p>
+            <div class="loader-grid"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+            <button type="button" id="cancel-convert">
+                <svg class="hi" width="16" height="16" aria-hidden="true" focusable="false"><use href="#hi-cancel-01"/></svg>
+                Cancel
+            </button>
+        </div>
+        <div id="toast" role="status">Conversion complete</div>
+        
+        <script type="application/json" id="lab-state">{"folder":"/Users/alex/Movies/harbor-day","stills":{"harbor-dawn.mp4":"/archive/assets/harbor.72c9c79a9709.svg","street-cam-02.mov":"/archive/assets/street.f17823dfa7d6.svg","phone-crossing.mov":"/archive/assets/phone.da4818030754.svg","ferry-wide.mp4":"/archive/assets/ferry.778949bae5f4.svg","market-hands.mp4":"/archive/assets/market.b2fc29ab8ec3.svg","old-tape-1998.avi":"/archive/assets/tape.575da339cc71.svg","rooftop-timelapse.mp4":"/archive/assets/rooftop.7fc561217302.svg","rain-window.webm":"/archive/assets/rain.cc6d7b2edfa8.svg","last-train.mkv":"/archive/assets/train.fe05aec6369f.svg"},"scene":"message","message":{"text":"Clip paths are absolute. Files that are not on this computer are left empty."},"prefs":{"version":1,"gridType":"2x2","width":1280,"height":720,"audio":"first","fit":"letterbox","padMode":"black","durationMode":"longest","lastSaveDir":"/Users/alex/Movies/harbor-day","paths":["/Users/alex/Movies/harbor-day/harbor-dawn.mp4","/Users/alex/Movies/harbor-day/street-cam-02.mov","/Users/alex/Movies/harbor-day/phone-crossing.mov","/Users/alex/Movies/harbor-day/ferry-wide.mp4",null,null,null,null,null]}}</script><script src="/archive/assets/bridge.a1c631b512a9.js"></script><script src="/archive/assets/media-accept.a05261642d09.js"></script>
+        <script src="/archive/assets/slot-fill.0a71fa6e7ef3.js"></script>
+        <script src="/archive/assets/cell-preview.936346abd138.js"></script>
+        <script src="/archive/assets/select.21a70e07ec75.js"></script>
+        <script src="/archive/assets/index.f2f9ff15155b.js"></script>
+    <script src="/archive/assets/next.c0d80263a6a9.js"></script><script src="/archive/assets/page.7e6525b3419b.js"></script></body>
+</html>

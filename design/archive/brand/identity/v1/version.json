@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "note": "First version in the lab",
+  "commit": "5c9c137",
+  "pages": [
+    "logo",
+    "app-icon",
+    "app-icon-in-system",
+    "site-icons",
+    "style-sheet",
+    "controls"
+  ]
+}

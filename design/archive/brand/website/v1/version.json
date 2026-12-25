@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "note": "First version in the lab",
+  "commit": "5c9c137",
+  "pages": [
+    "site-home",
+    "site-download",
+    "site-help",
+    "site-news",
+    "site-404"
+  ]
+}

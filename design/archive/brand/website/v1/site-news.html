@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What’s new in Tessel 1.6.1</title>
+<link rel="stylesheet" href="/archive/assets/tokens.e5940762ad59.css">
+<link rel="stylesheet" href="/archive/assets/website.3da4f938b5f7.css">
+<script src="/archive/assets/page.7e6525b3419b.js" defer></script>
+</head>
+<body class="site">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top wrap">
+  <a class="brand" href="site-home.html"><svg class="wordmark" viewBox="0 0 355.25 56.25" fill="currentColor" role="img" aria-label="Tessel"><path transform="translate(0)" d="M56.25 56.25H42.1875V14.0625H0V0H56.25V56.25Z"/><path transform="translate(59.5)" d="M56.25 0V14.0625H14.0625V21.0938H56.25V35.1562H14.0625V42.1875H56.25V56.25H0V0H56.25Z"/><path transform="translate(119.27)" d="M56.25 0V14.0625H14.0625V21.0938H56.25V56.25H0V42.1875H42.1875V35.1562H0V0H56.25Z"/><path transform="translate(179.03)" d="M56.25 0V14.0625H14.0625V21.0938H56.25V56.25H0V42.1875H42.1875V35.1562H0V0H56.25Z"/><path transform="translate(238.8)" d="M56.25 0V14.0625H14.0625V21.0938H56.25V35.1562H14.0625V42.1875H56.25V56.25H0V0H56.25Z"/><path transform="translate(299)" d="M0 0H14.0625V42.1875H56.25V56.25H0V0Z"/></svg></a>
+  <nav aria-label="Pages"><a href="site-download.html">Download</a><a href="site-help.html">Help</a><a href="site-news.html" aria-current="page">What’s new</a></nav>
+</header>
+<main id="main" class="news wrap">
+  <div class="news-head">
+    <h1><span>Tessel</span> 1.6.1</h1>
+    <p class="lead">What the current version does.</p>
+    <a class="btn is-main" href="site-download.html"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true"><path d="M2.99969 17.0002C2.99969 17.9302 2.99969 18.3952 3.10192 18.7767C3.37932 19.8119 4.18796 20.6206 5.22324 20.898C5.60474 21.0002 6.06972 21.0002 6.99969 21.0002L16.9997 21.0002C17.9297 21.0002 18.3947 21.0002 18.7762 20.898C19.8114 20.6206 20.6201 19.8119 20.8975 18.7767C20.9997 18.3952 20.9997 17.9302 20.9997 17.0002" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M16.4998 11.5002C16.4998 11.5002 13.1856 16.0002 11.9997 16.0002C10.8139 16.0002 7.49976 11.5002 7.49976 11.5002M11.9997 15.0002V3.00016" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg>Get Tessel 1.6.1</a>
+    <p>The same version for macOS, Windows and Linux, with FFmpeg 7.1 inside.</p>
+    <p>To hear about the next one, choose Watch, then Releases, <a href="https://github.com/jamesso/tessel">on GitHub</a>. Older versions are in <a href="https://github.com/jamesso/tessel/releases">all releases</a>.</p>
+  </div>
+  <div class="news-list"><section><h2>Place the clips</h2><div class="mini"><span class="cell"><img src="/archive/assets/harbor.72c9c79a9709.svg" alt=""></span><span class="cell"><img src="/archive/assets/street.f17823dfa7d6.svg" alt=""></span><span class="cell"><img src="/archive/assets/phone.da4818030754.svg" alt=""></span><span class="cell"><img src="/archive/assets/ferry.778949bae5f4.svg" alt=""></span><span class="cell"><img src="/archive/assets/market.b2fc29ab8ec3.svg" alt=""></span><span class="cell is-empty"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" aria-hidden="true"><path d="M12.001 4.00101V20.001" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/><path d="M20.001 12.001L4.00098 12.001" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/></svg></span></div><ul><li>2×2 and 3×3 grids. Drop several files at once.</li><li>Each cell shows the first frame and the file name.</li><li>Drag a clip onto another to swap them, or onto an empty cell to copy it.</li></ul></section><section><h2>Set the output</h2><div class="mini is-two"><span class="cell is-black"><img src="/archive/assets/phone.da4818030754.svg" alt=""></span><span class="cell is-crop"><img src="/archive/assets/phone.da4818030754.svg" alt=""></span></div><ul><li>1280×720 or 1920×1080.</li><li>Mute, or the sound of one cell.</li><li>Letterbox or crop.</li><li>Full length, or stop at 5, 15, 30 or 60 seconds. Short clips end in black or freeze.</li></ul></section><section><h2>Convert</h2><div class="cell news-app"><div class="app is-small"><iframe src="/archive/assets/converting.ca1a12ecc969.html" title="The Tessel window while it converts" tabindex="-1" loading="eager"></iframe></div></div><ul><li>See the progress, and cancel if you need to.</li><li>The grid stays filled after an export, so you can change it and export again.</li></ul></section><section><h2>Come back later</h2><pre class="cell news-file" tabindex="0"><b>tessel-layout.json</b>
+{
+  "gridType": "2x2",
+  "fit": "letterbox",
+  "paths": [
+    "/Users/alex/Movies/harbor-day/harbor-dawn.mp4",
+    "/Users/alex/Movies/harbor-day/street-cam-02.mov",
+    "/Users/alex/Movies/harbor-day/phone-crossing.mov",
+    …</pre><ul><li>Tessel opens with your last clips, settings and save folder.</li><li>Export a layout to a JSON file and import it again.</li><li>Files that are missing are skipped.</li></ul></section></div>
+</main>
+<footer class="foot wrap">
+  <div class="foot-word" role="img" aria-label="Tessel"><span class="cell"><svg class="letter" viewBox="0 0 56.25 56.25" fill="currentColor" aria-hidden="true"><path d="M56.25 56.25H42.1875V14.0625H0V0H56.25V56.25Z"/></svg></span><span class="cell"><svg class="letter" viewBox="0 0 56.25 56.25" fill="currentColor" aria-hidden="true"><path d="M56.25 0V14.0625H14.0625V21.0938H56.25V35.1562H14.0625V42.1875H56.25V56.25H0V0H56.25Z"/></svg></span><span class="cell"><svg class="letter" viewBox="0 0 56.25 56.25" fill="currentColor" aria-hidden="true"><path d="M56.25 0V14.0625H14.0625V21.0938H56.25V56.25H0V42.1875H42.1875V35.1562H0V0H56.25Z"/></svg></span><span class="cell"><svg class="letter" viewBox="0 0 56.25 56.25" fill="currentColor" aria-hidden="true"><path d="M56.25 0V14.0625H14.0625V21.0938H56.25V56.25H0V42.1875H42.1875V35.1562H0V0H56.25Z"/></svg></span><span class="cell"><svg class="letter" viewBox="0 0 56.25 56.25" fill="currentColor" aria-hidden="true"><path d="M56.25 0V14.0625H14.0625V21.0938H56.25V35.1562H14.0625V42.1875H56.25V56.25H0V0H56.25Z"/></svg></span><span class="cell"><svg class="letter" viewBox="0 0 56.25 56.25" fill="currentColor" aria-hidden="true"><path d="M0 0H14.0625V42.1875H56.25V56.25H0V0Z"/></svg></span></div>
+  <p>Tessel 1.6.1. <a href="https://github.com/jamesso/tessel/blob/master/LICENSE">MIT License</a> for the app, <a href="https://github.com/jamesso/tessel/blob/master/NOTICE">GPL</a> for the bundled FFmpeg.</p>
+  <p><a href="https://github.com/jamesso/tessel">Source code</a> <a href="https://github.com/jamesso/tessel/issues">Issues</a> <a href="https://github.com/jamesso/tessel/releases">All releases</a></p>
+</footer>
+<script>
+const system = /Win/.test(navigator.platform) ? 'windows' : /Linux/.test(navigator.platform) ? 'linux' : 'macos';
+document.querySelectorAll('[data-system]').forEach((a) => a.classList.toggle('is-main', a.dataset.system === system));
+document.querySelector('[data-copy]')?.addEventListener('click', async ({ currentTarget: button }) => {
+  const done = await navigator.clipboard.writeText(button.dataset.copy).then(() => true, () => false);
+  button.querySelector('span').textContent = done ? 'Copied' : 'Could not copy. Use the address below.';
+});
+</script>
+</body>
+</html>
